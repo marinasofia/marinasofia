@@ -1,14 +1,12 @@
 <p align="center"><img src="assets/hud-banner.svg" width="100%" alt="Marina Martin. Data and AI analyst."></p>
-<p align="center"><img src="assets/hud-term.svg" width="100%" alt="I help finance, ops and product teams replace manual reporting with tested data models and AI agents."></p>
+<p align="center"><img src="assets/hud-term.svg" width="100%" alt="I help teams replace manual work with tested data models, clear analysis and AI agents."></p>
 
 <p align="center"><a href="https://www.linkedin.com/in/marinasofiaml/"><img src="assets/hud-btn-linkedin.svg" height="26"></a> <a href="https://marinasofia.github.io/"><img src="assets/hud-btn-portfolio.svg" height="26"></a> <a href="https://marinasofia.github.io/lofi.html"><img src="assets/hud-btn-text.svg" height="26"></a></p>
 <p align="center"><img src="assets/hud-stats.svg" height="26" alt="SQL, dbt, Python, Postgres, LangGraph, Claude API"></p>
 
 ### Hi, I'm Marina 👋
 
-I'm a data and AI analyst in New York. I build the data models and AI agents that replace manual reporting, and I make every number show its work: tests, reconciliations and cited sources.
-
-My AI agents run in real finance work: a finance team runs my P&L reconciliation every month (4 hours down to 3 minutes) and uses my statement agent to turn PDF bank statements into checked Excel.
+I'm a data and AI analyst in New York. I turn messy data and manual work into tools people trust: tested data models, clear analysis, and AI agents that show their work. My agents run in real teams' day to day work, and I care as much about whether a number is right as how fast it arrives.
 
 **Open to** summer 2027 internships and new grad data, analytics and AI roles in New York. Graduating May 2027, BBA in Computer Information Systems, Baruch College.
 
@@ -19,9 +17,8 @@ Best way to reach me is [LinkedIn](https://www.linkedin.com/in/marinasofiaml/).
 ```python
 marina = {
     "role":   "Data and AI Analyst",
-    "helps":  "finance, ops and product teams stop rebuilding the same report by hand",
+    "helps":  "teams stop rebuilding the same report by hand",
     "how":    "SQL and dbt models with tests, plus AI agents for the manual steps",
-    "proof":  "a monthly P&L reconciliation cut from 4 hours to 3 minutes",
     "based":  "New York",
 }
 ```
@@ -71,7 +68,7 @@ Reads 972 company job boards in one run, sets aside 95.6% with explainable rules
 
 🧾 **[Statement Agent](https://github.com/marinasofia/statement-agent)**
 
-<sub><b>LangGraph agent · adopted by a finance team</b></sub><br>
+<sub><b>LangGraph agent · in real use</b></sub><br>
 Turns PDF bank statements into Excel. The model only extracts; arithmetic decides. A statement is trusted only when its balances reconcile to the cent, and the repair agent can change a number only by citing the line it read.
 
 <img src="assets/hud-m-st1.svg" height="20"> <img src="assets/hud-m-st2.svg" height="20">
