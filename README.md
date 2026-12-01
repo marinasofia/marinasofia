@@ -6,7 +6,7 @@
 
 ### Hi, I'm Marina 👋
 
-I'm a data and AI analyst in New York. I take ideas from raw data to products people rely on every day: I find the question in the data, build the pipelines and AI agents behind the answer, and ship the tool into real teams' hands. My rule for all of it: the model reads, plain code decides what to trust.
+I'm a data and AI analyst in New York. I take ideas from raw data to products people rely on every day. I find the question in the data, build the pipelines and AI agents behind the answer, and ship the tool into real teams' hands. In everything I build, the model reads and plain code decides what to trust.
 
 Best way to reach me is [LinkedIn](https://www.linkedin.com/in/marinasofiaml/).
 
