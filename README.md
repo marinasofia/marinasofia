@@ -6,9 +6,7 @@
 
 ### Hi, I'm Marina 👋
 
-I'm a data and AI analyst in New York. I turn messy data and manual work into tools people trust: tested data models, clear analysis, and AI agents that show their work. My agents run in real teams' day to day work, and I care as much about whether a number is right as how fast it arrives.
-
-**Open to** summer 2027 internships and new grad data, analytics and AI roles in New York. Graduating May 2027, BBA in Computer Information Systems, Baruch College.
+I'm a data and AI analyst in New York. I build AI agents and data pipelines that do real work, from screening job boards every morning to turning bank statements into spreadsheets. My rule for all of them: the model reads, plain code decides what to trust.
 
 Best way to reach me is [LinkedIn](https://www.linkedin.com/in/marinasofiaml/).
 
