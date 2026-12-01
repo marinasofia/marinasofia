@@ -1,4 +1,5 @@
 <p align="center"><img src="assets/hud-banner.svg" width="100%" alt="Marina Martin. Product, data, AI agents."></p>
+<p align="center"><img src="assets/hud-term.svg" width="100%" alt="I help finance, ops and product teams replace manual reporting with tested data models and AI agents."></p>
 
 <p align="center"><a href="https://www.linkedin.com/in/marinasofiaml/"><img src="assets/hud-btn-linkedin.svg" height="26"></a> <a href="https://marinasofia.github.io/"><img src="assets/hud-btn-portfolio.svg" height="26"></a> <a href="https://marinasofia.github.io/lofi.html"><img src="assets/hud-btn-text.svg" height="26"></a></p>
 <p align="center"><img src="assets/hud-stats.svg" height="26" alt="SQL, dbt, Python, Postgres, LangGraph, Claude API"></p>
@@ -10,6 +11,25 @@ I'm Marina, a data and AI developer in New York. I build data tools and AI agent
 I made a [map of every Y Combinator company](https://marinasofia.github.io/yc-gap-map/) that shows where markets are crowded and where the gaps are. What I'm building now is [Sourcer](https://github.com/marinasofia/sourcer), which reads the job boards of 3,000+ companies every morning. My portfolio is a [New York subway car](https://marinasofia.github.io/) you can ride.
 
 Best way to reach me is [LinkedIn](https://www.linkedin.com/in/marinasofiaml/).
+
+## 🔗 about
+
+```python
+marina = {
+    "role":   "Analytics Engineer",
+    "lane":   "finance, operations and product data",
+    "helps":  "teams stop rebuilding the same report by hand every month",
+    "how":    "SQL and dbt models with tests, plus AI agents for the manual steps",
+    "based":  "New York",
+}
+```
+
+<details>
+<summary>🌱 <b>how I got here. click for the short version</b></summary>
+
+BI and automation work taught me most reporting problems are definition problems. Now I build the models and the agents end to end, and make both show their work.
+
+</details>
 
 ## 🚀 projects
 
