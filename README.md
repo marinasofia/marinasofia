@@ -1,32 +1,8 @@
 <p align="center"><img src="assets/hud-banner.svg" width="100%" alt="Marina Martin. Data and AI analyst."></p>
-<p align="center"><img src="assets/hud-term.svg" width="100%" alt="I help teams replace manual work with tested data models, clear analysis and AI agents."></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/marinasofiaml/"><img src="assets/hud-btn-linkedin.svg" height="26"></a> <a href="https://marinasofia.github.io/"><img src="assets/hud-btn-portfolio.svg" height="26"></a> <a href="https://marinasofia.github.io/lofi.html"><img src="assets/hud-btn-text.svg" height="26"></a></p>
-<p align="center"><img src="assets/hud-stats.svg" height="26" alt="SQL, dbt, Python, Postgres, LangGraph, Claude API"></p>
+I played competitive chess, so I know what it's like to lose to something I did twenty moves ago. Now I build data and AI tools that catch the mistake while you can still fix it.
 
-### Hi, I'm Marina 👋
-
-I'm a data and AI analyst in New York. I take ideas from raw data to products people rely on every day. I find the question in the data, build the pipelines and AI agents behind the answer, and ship the tool into real teams' hands. In everything I build, the model reads and plain code decides what to trust.
-
-Best way to reach me is [LinkedIn](https://www.linkedin.com/in/marinasofiaml/).
-
-## 🔗 about
-
-```python
-marina = {
-    "role":   "Data and AI Analyst",
-    "helps":  "teams stop rebuilding the same report by hand",
-    "how":    "SQL and dbt models with tests, plus AI agents for the manual steps",
-    "based":  "New York",
-}
-```
-
-<details>
-<summary>🌱 <b>how I got here. click for the short version</b></summary>
-
-BI and automation work taught me most reporting problems are definition problems. Now I build the models and the agents end to end, and make both show their work.
-
-</details>
+[Portfolio](https://marinasofia.github.io/) · [Text version](https://marinasofia.github.io/lofi.html) · [LinkedIn](https://www.linkedin.com/in/marinasofiaml/)
 
 ## 🚀 projects
 
@@ -34,68 +10,84 @@ BI and automation work taught me most reporting problems are definition problems
 <tr>
 <td width="50%" valign="top">
 
-🗺️ **Y Combinator Gap Map**
+### 🗺️ [YC Gap Map](https://github.com/marinasofia/yc-gap-map)
 
-<sub><b>analytics engineering · dbt warehouse</b></sub><br>
-Which startup markets are crowded, which are dying, and which has nobody built yet? Every Y Combinator company on one map.<br>
-<b>Finding:</b> consumer social is the riskiest market. 61% of mature social startups are inactive, against 27% across Y Combinator, and 7 of 147 Requests for Startups still have no matching company.
+<sub><b>analytics engineering · dbt warehouse</b></sub>
 
-<img src="assets/hud-m-yc1.svg" height="20"> <img src="assets/hud-m-yc2.svg" height="20">
+Maps every Y Combinator company to show which markets are crowded, dying or open.
+
+<b>Takeaway:</b> 61% of mature consumer social startups are inactive, against 27% overall.
+
+<img src="assets/card-yc1.svg" height="28" align="top" alt="6,331 companies"> <img src="assets/card-yc2.svg" height="28" align="top" alt="132 dbt tests">
 
 `dbt` `DuckDB` `SQL` `embeddings`
+
+<a href="https://marinasofia.github.io/yc-gap-map/"><img src="assets/card-btn-map.svg" height="28" align="top" alt="Try the map"></a> <a href="https://github.com/marinasofia/yc-gap-map"><img src="assets/card-btn-repo.svg" height="28" align="top" alt="View the YC Gap Map repo"></a>
 
 </td>
 <td width="50%" valign="top">
 
-🔎 **[Sourcer](https://github.com/marinasofia/sourcer)**
+### 🔎 [Sourcer](https://github.com/marinasofia/sourcer)
 
-<sub><b>data pipeline · Claude scoring</b></sub><br>
-Reads 972 company job boards in one run, sets aside 95.6% with explainable rules before any model call, and has Claude score the rest against quoted evidence.<br>
-<b>Result:</b> resumes it tailored drew more than twice the reply rate of general ones (3 of 5 against 10 of 37).
+<sub><b>data pipeline · Claude scoring</b></sub>
 
-<img src="assets/hud-m-src1.svg" height="20"> <img src="assets/hud-m-src2.svg" height="20">
+Reads 972 job boards in a run and has Claude score only the roles that could fit.
 
-`Python` `Claude API` `rules engine`
+<b>Takeaway:</b> plain rules cut 95.6% of 63,374 postings before any AI call.
 
-<a href="https://github.com/marinasofia/sourcer"><img src="assets/hud-cb-repo.svg" height="22"></a>
+<img src="assets/card-src1.svg" height="28" align="top" alt="63,374 postings in one run"> <img src="assets/card-src2.svg" height="28" align="top" alt="95.6% cut by rules">
+
+`Python` `Claude API` `LangGraph` `SQLite`
+
+<a href="https://github.com/marinasofia/sourcer/blob/main/docs/images/tour.gif"><img src="assets/card-btn-demo.svg" height="28" align="top" alt="Watch the demo"></a> <a href="https://github.com/marinasofia/sourcer"><img src="assets/card-btn-repo.svg" height="28" align="top" alt="View the Sourcer repo"></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-🧾 **[Statement Agent](https://github.com/marinasofia/statement-agent)**
+### 🧾 [Statement Agent](https://github.com/marinasofia/statement-agent)
 
-<sub><b>LangGraph agent · in real use</b></sub><br>
-Turns PDF bank statements into Excel. The model only extracts; arithmetic decides. A statement is trusted only when its balances reconcile to the cent, and the repair agent can change a number only by citing the line it read.
+<sub><b>document extraction · LangGraph agent</b></sub>
 
-<img src="assets/hud-m-st1.svg" height="20"> <img src="assets/hud-m-st2.svg" height="20">
+Turns PDF bank statements into Excel and flags any that are off by a single cent.
 
-`LangGraph` `Python` `Excel`
+<b>Takeaway:</b> AI reads the numbers, but arithmetic decides if they're right.
 
-<a href="https://github.com/marinasofia/statement-agent"><img src="assets/hud-cb-repo.svg" height="22"></a>
+<img src="assets/card-st1.svg" height="28" align="top" alt="To the cent balance check"> <img src="assets/card-st2.svg" height="28" align="top" alt="Human review queue">
+
+`Python` `Claude API` `LangGraph` `Pydantic`
+
+<a href="https://github.com/marinasofia/statement-agent/blob/main/docs/demo.gif"><img src="assets/card-btn-demo.svg" height="28" align="top" alt="Watch the demo"></a> <a href="https://github.com/marinasofia/statement-agent"><img src="assets/card-btn-repo.svg" height="28" align="top" alt="View the Statement Agent repo"></a>
 
 </td>
 <td width="50%" valign="top">
 
-📚 **[Knowledge Assistant](https://github.com/marinasofia/knowledge-assistant)**
+### 📚 [Knowledge Assistant](https://github.com/marinasofia/knowledge-assistant)
 
-<sub><b>policy answers · held out eval</b></sub><br>
-Answers staff policy questions with the exact approved passage, names the winning policy when two disagree, and declines when nothing covers it, so a wrong answer never reaches staff.<br>
-<b>Finding:</b> plain keyword search matched hybrid retrieval in a paired test, so it ships the simpler system.
+<sub><b>policy search · cited answers</b></sub>
 
-<img src="assets/hud-m-ka1.svg" height="20"> <img src="assets/hud-m-ka2.svg" height="20">
+Answers staff questions with the exact approved policy, or says there isn't one.
 
-`FastAPI` `Postgres RLS` `pgvector` `React`
+<b>Takeaway:</b> a confident wrong answer costs a team more than no answer.
 
-<a href="https://github.com/marinasofia/knowledge-assistant"><img src="assets/hud-cb-repo.svg" height="22"></a>
+<img src="assets/card-ka1.svg" height="28" align="top" alt="Word for word cited quotes"> <img src="assets/card-ka2.svg" height="28" align="top" alt="Row level security">
+
+`FastAPI` `Postgres` `pgvector` `React`
+
+<a href="https://github.com/marinasofia/knowledge-assistant/blob/main/docs/demo.gif"><img src="assets/card-btn-demo.svg" height="28" align="top" alt="Watch the demo"></a> <a href="https://github.com/marinasofia/knowledge-assistant"><img src="assets/card-btn-repo.svg" height="28" align="top" alt="View the Knowledge Assistant repo"></a>
 
 </td>
 </tr>
 </table>
 
-**Also:** [Bank Churn Model](https://github.com/marinasofia/bank-churn-model) ranks credit card customers for retention calls, sized to what the team can call, with two plain reasons per customer and a fairness audit · [plan-committee](https://plan-committee.pages.dev/) has AI agents argue in a group chat until they pick one real night out, and runs with no key.
+**More things I've made**
+
+- [Sakura Terminal](https://github.com/marinasofia/sakura-terminal): a pixel flower on my Mac that tells me which Claude Code agent needs me
+- [Bank Churn Model](https://github.com/marinasofia/bank-churn-model): who a bank should call first and why, with a fairness audit
+- [Relationship App](https://marinasofia.github.io/relationship-app/): shows who you are losing touch with
+- [plan-committee](https://plan-committee.pages.dev/): AI agents argue in a group chat until they pick a night out
 
 ## 🚇 ride the portfolio
 
-<a href="https://marinasofia.github.io/"><img src="assets/portfolio.gif" width="100%" alt="My portfolio, a New York subway car"></a>
+<a href="https://marinasofia.github.io/"><img src="assets/portfolio.webp" width="100%" alt="My portfolio, built as a New York subway car you can ride"></a>
