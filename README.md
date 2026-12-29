@@ -90,4 +90,4 @@ Answers staff questions with the exact passage from an approved policy. If no ap
 
 ## 🚇 ride the portfolio
 
-<a href="https://marinasofia.github.io/"><img src="assets/portfolio.gif" width="100%" alt="My portfolio, built as a New York subway car you can ride"></a>
+<a href="https://marinasofia.github.io/"><img src="assets/portfolio.webp" width="100%" alt="My portfolio, built as a New York subway car you can ride"></a>
