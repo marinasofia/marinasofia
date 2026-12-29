@@ -14,15 +14,15 @@ I played competitive chess, so I know what it's like to lose to something I did 
 
 <sub><b>analytics engineering · dbt warehouse</b></sub>
 
-Every Y Combinator company on one map, so you can see which startup markets are crowded, which are dying and which are still open.
+Maps every Y Combinator company to show which markets are crowded, dying or open.
 
-<b>Finding:</b> consumer social is the riskiest. 61% of mature startups there are inactive, against 27% across YC.
+<b>Takeaway:</b> 61% of mature consumer social startups are inactive, against 27% overall.
 
-<img src="assets/card-yc1.svg" height="28" alt="6,331 companies"> <img src="assets/card-yc2.svg" height="28" alt="132 dbt tests">
+<img src="assets/card-yc1.svg" height="28" align="top" alt="6,331 companies"> <img src="assets/card-yc2.svg" height="28" align="top" alt="132 dbt tests">
 
 `dbt` `DuckDB` `SQL` `embeddings`
 
-<a href="https://marinasofia.github.io/yc-gap-map/"><img src="assets/card-btn-map.svg" height="28" alt="Try the map"></a> <a href="https://github.com/marinasofia/yc-gap-map"><img src="assets/card-btn-repo.svg" height="28" alt="View the YC Gap Map repo"></a>
+<a href="https://marinasofia.github.io/yc-gap-map/"><img src="assets/card-btn-map.svg" height="28" align="top" alt="Try the map"></a> <a href="https://github.com/marinasofia/yc-gap-map"><img src="assets/card-btn-repo.svg" height="28" align="top" alt="View the YC Gap Map repo"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -31,15 +31,15 @@ Every Y Combinator company on one map, so you can see which startup markets are 
 
 <sub><b>data pipeline · Claude scoring</b></sub>
 
-Reads 972 company job boards in one run, drops what can't fit with plain rules, then has Claude score the rest against your work history.
+Reads 972 job boards in a run and has Claude score only the roles that could fit.
 
-<b>Finding:</b> the rules alone cut 95.6% of 63,374 postings before any model call.
+<b>Takeaway:</b> plain rules cut 95.6% of 63,374 postings before any AI call.
 
-<img src="assets/card-src1.svg" height="28" alt="63,374 postings in one run"> <img src="assets/card-src2.svg" height="28" alt="95.6% cut by rules">
+<img src="assets/card-src1.svg" height="28" align="top" alt="63,374 postings in one run"> <img src="assets/card-src2.svg" height="28" align="top" alt="95.6% cut by rules">
 
 `Python` `Claude API` `LangGraph` `SQLite`
 
-<a href="https://github.com/marinasofia/sourcer/blob/main/docs/images/tour.gif"><img src="assets/card-btn-demo.svg" height="28" alt="Watch the demo"></a> <a href="https://github.com/marinasofia/sourcer"><img src="assets/card-btn-repo.svg" height="28" alt="View the Sourcer repo"></a>
+<a href="https://github.com/marinasofia/sourcer/blob/main/docs/images/tour.gif"><img src="assets/card-btn-demo.svg" height="28" align="top" alt="Watch the demo"></a> <a href="https://github.com/marinasofia/sourcer"><img src="assets/card-btn-repo.svg" height="28" align="top" alt="View the Sourcer repo"></a>
 
 </td>
 </tr>
@@ -50,15 +50,15 @@ Reads 972 company job boards in one run, drops what can't fit with plain rules, 
 
 <sub><b>document extraction · LangGraph agent</b></sub>
 
-Turns PDF bank statements into Excel. Claude reads the text and plain arithmetic checks it, so one wrong cent gets the statement flagged.
+Turns PDF bank statements into Excel and flags any that are off by a single cent.
 
-<b>Finding:</b> it passed all 11 synthetic test cases, including a statement with instructions planted to fool the AI.
+<b>Takeaway:</b> AI reads the numbers, but arithmetic decides if they're right.
 
-<img src="assets/card-st1.svg" height="28" alt="11 of 11 test cases passed"> <img src="assets/card-st2.svg" height="28" alt="$0.0025 median per statement">
+<img src="assets/card-st1.svg" height="28" align="top" alt="To the cent balance check"> <img src="assets/card-st2.svg" height="28" align="top" alt="Human review queue">
 
 `Python` `Claude API` `LangGraph` `Pydantic`
 
-<a href="https://github.com/marinasofia/statement-agent/blob/main/docs/demo.gif"><img src="assets/card-btn-demo.svg" height="28" alt="Watch the demo"></a> <a href="https://github.com/marinasofia/statement-agent"><img src="assets/card-btn-repo.svg" height="28" alt="View the Statement Agent repo"></a>
+<a href="https://github.com/marinasofia/statement-agent/blob/main/docs/demo.gif"><img src="assets/card-btn-demo.svg" height="28" align="top" alt="Watch the demo"></a> <a href="https://github.com/marinasofia/statement-agent"><img src="assets/card-btn-repo.svg" height="28" align="top" alt="View the Statement Agent repo"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -67,15 +67,15 @@ Turns PDF bank statements into Excel. Claude reads the text and plain arithmetic
 
 <sub><b>policy search · cited answers</b></sub>
 
-Answers staff questions with the exact passage from an approved policy. If no approved policy covers the question, it says that and stops there.
+Answers staff questions with the exact approved policy, or says there isn't one.
 
-<b>Finding:</b> hybrid search wasn't reliably better than plain keyword search, so I kept the simpler one.
+<b>Takeaway:</b> a confident wrong answer costs a team more than no answer.
 
-<img src="assets/card-ka1.svg" height="28" alt="10 of 10 unanswerable refused"> <img src="assets/card-ka2.svg" height="28" alt="60 test questions">
+<img src="assets/card-ka1.svg" height="28" align="top" alt="Word for word cited quotes"> <img src="assets/card-ka2.svg" height="28" align="top" alt="Row level security">
 
 `FastAPI` `Postgres` `pgvector` `React`
 
-<a href="https://github.com/marinasofia/knowledge-assistant/blob/main/docs/demo.gif"><img src="assets/card-btn-demo.svg" height="28" alt="Watch the demo"></a> <a href="https://github.com/marinasofia/knowledge-assistant"><img src="assets/card-btn-repo.svg" height="28" alt="View the Knowledge Assistant repo"></a>
+<a href="https://github.com/marinasofia/knowledge-assistant/blob/main/docs/demo.gif"><img src="assets/card-btn-demo.svg" height="28" align="top" alt="Watch the demo"></a> <a href="https://github.com/marinasofia/knowledge-assistant"><img src="assets/card-btn-repo.svg" height="28" align="top" alt="View the Knowledge Assistant repo"></a>
 
 </td>
 </tr>
