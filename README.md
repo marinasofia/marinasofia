@@ -1,15 +1,13 @@
 <p align="center"><img src="assets/hud-banner.svg" width="100%" alt="Marina Martin. Data and AI analyst."></p>
 
-I'm Marina. I work on data and AI in New York.
-
-Lately I put all 6,331 Y Combinator companies on one map to see which kinds of startup keep dying. Consumer social, mostly: 61% of the older ones are inactive, against 27% across YC. [Open the map](https://marinasofia.github.io/yc-gap-map/) and look up your own market.
+I played competitive chess, so I know what it's like to lose to something I did twenty moves ago. Now I build data and AI tools that catch the mistake while you can still fix it.
 
 [Portfolio](https://marinasofia.github.io/) · [Text version](https://marinasofia.github.io/lofi.html) · [LinkedIn](https://www.linkedin.com/in/marinasofiaml/)
 
 ### Start here
 
 **[YC Gap Map](https://github.com/marinasofia/yc-gap-map)** · [live map](https://marinasofia.github.io/yc-gap-map/) · [one pager](https://github.com/marinasofia/yc-gap-map/blob/main/docs/one-pager.md)<br>
-Which startup markets are open, crowded or dying? Shutdown risk peaks between years 2 and 5, at about 6% a year.<br>
+Which startup markets are open, crowded or dying? Consumer social fails most: 61% of the older companies are inactive, against 27% across YC.<br>
 <sub>dbt, DuckDB, SQL, embeddings, survival analysis</sub>
 
 **[Statement Agent](https://github.com/marinasofia/statement-agent)** · [demo and eval](https://github.com/marinasofia/statement-agent#evaluation)<br>
